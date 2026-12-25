@@ -72,35 +72,35 @@ is neutral grey; the single splash of colour is an accent you pick yourself.
 
 <p><a id="3-screenshots" href="#3-screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/3-screenshots-dark.svg"><img src=".github/assets/sections/3-screenshots.svg" alt="3. Screenshots" width="100%"></picture></a></p>
 
-<p align="center">
-  <img src=".github/assets/screenshots/flat-monkey-dark-sunflower.png" alt="Flat Monkey Dark with the default sunflower accent" width="92%">
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-sunflower.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-sunflower-light.png" alt="Flat Monkey Dark with the default sunflower accent" width="100%"></picture></p>
 
-<p align="center"><sub>The default sunflower accent <code>#FFE000</code>. Selection, now-playing, waveform and stars all follow it.</sub></p>
+### Sunflower by default
 
-<br>
-
-<p align="center">
-  <img src=".github/assets/screenshots/flat-monkey-dark-blue.png" alt="Flat Monkey Dark with a blue accent" width="92%">
-</p>
-
-<p align="center"><sub>Pick blue in the accent picker and the whole skin follows.</sub></p>
+Selection, waveform, stars and the track that is playing all share one accent colour.
 
 <br>
 
-<p align="center">
-  <img src=".github/assets/screenshots/flat-monkey-dark-green.png" alt="Flat Monkey Dark with a green accent" width="92%">
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-blue.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-blue-light.png" alt="Flat Monkey Dark with a blue accent" width="100%"></picture></p>
 
-<p align="center"><sub>Or green…</sub></p>
+### Pick blue and the whole skin follows
+
+The accent picker is under Options, Skin. Any colour you pick runs through the whole player.
 
 <br>
 
-<p align="center">
-  <img src=".github/assets/screenshots/flat-monkey-dark-magenta.png" alt="Flat Monkey Dark with a magenta accent" width="92%">
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-green.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-green-light.png" alt="Flat Monkey Dark with a green accent" width="100%"></picture></p>
 
-<p align="center"><sub>…or magenta. Any colour works; text and icons auto-switch between dark and light so it stays readable.</sub></p>
+### Or green
+
+Text and icons on the accent switch between dark and light, so they stay readable.
+
+<br>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-magenta.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/flat-monkey-dark/main/.github/assets/screenshots/flat-monkey-dark-magenta-light.png" alt="Flat Monkey Dark with a magenta accent" width="100%"></picture></p>
+
+### Or magenta
+
+Paste a hex code or drag the picker until you like it.
 
 <br>
 
